@@ -7,12 +7,12 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBshd1RdR5CMsBnwhZThxrxuTPEKBUPwLQ",
-  authDomain: "recipeapp-f7462.firebaseapp.com",
-  projectId: "recipeapp-f7462",
-  storageBucket: "recipeapp-f7462.firebasestorage.app",
-  messagingSenderId: "737499718658",
-  appId: "1:737499718658:web:302c391d3b11d69f61f31b"
+apiKey: import.meta.env.VITE_apiKey ,
+authDomain: import.meta.env.VITE_authDomain,
+projectId:  import.meta.env.VITE_projectId,
+storageBucket:  import.meta.env.VITE_storageBucket,
+messagingSenderId:  import.meta.env.VITE_messagingSenderId,
+appId:  import.meta.env.VITE_appId
 };
 
 // Initialize Firebase
