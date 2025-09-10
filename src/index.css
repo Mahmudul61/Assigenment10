@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.dark-theme {
+ --main-heading:#849198;
+ --second-heading: red;
+ --paragraph-color: #fff ;
+ --btn-bg-color: #0092ed;
+ --btn-text-color: #111b20;
+ --bg-color: #111b20 ;
+}
+.light-them{
+     --main-heading:#849198;
+ --second-heading:green;
+ --paragraph-color: #808080 ;
+ --btn-bg-color:  #111b20;
+ --btn-text-color:#fff;
+ --bg-color: #fff ;
+}
